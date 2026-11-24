@@ -53,7 +53,7 @@ int main(void)
     int x = 0;
     int y = 0;
 
-    printf("commands: move dx dy | where | quit\n");
+    printf("commands: move dx dy | where | quitq\n");
 
     while (fgets(line, sizeof line, stdin) != NULL) {
         p = strchr(line, '\n');
