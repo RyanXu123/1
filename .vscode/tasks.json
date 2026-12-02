@@ -67,6 +67,27 @@
         "panel": "shared",
         "clear": true
       }
+    },
+    {
+      "label": "编译并运行 p68i 多文件示例",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "chcp 65001>nul & gcc -std=c11 -Wall -Wextra -Werror main.c position.c -o p68i_multifile.exe && .\\p68i_multifile.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\_teacher\\demo\\p68i_multifile"
+      },
+      "group": "build",
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
     }
   ]
 }
