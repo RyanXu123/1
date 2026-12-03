@@ -43,3 +43,17 @@ void doSetX(int argc, char *argv[], int *x)
         printf("x=%d\n", *x);
     }
 }
+void dosety(int argc,char *argv[],int *y)
+{
+    long candidate;
+       if (argc != 2) {
+        printf("setx needs exactly 1 argument\n");
+    } else if (!readNum(argv[1], &candidate)) {
+        printf("bad x: %s\n", argv[1]);
+    } else if (!in_range(candidate, -10000, 10000)) {
+        printf("x is limited to -10000..10000\n");
+    } else {
+        *y = (int)candidate;
+        printf("y=%d\n", *y);
+    }
+}
