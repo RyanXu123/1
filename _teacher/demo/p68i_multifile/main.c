@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#include "position.h"
+#include "1.h"
 
 static void run_case(int argc, char *argv[], int *x )
 {
@@ -31,7 +31,7 @@ int main(void)
     run_case(2, case_bad, &x);
     run_case(1, case_missing, &x);
     run_case(2, case_big, &x);
-       char *case_ok1[] = {"sety", "42"};
+       char *case_ok1[] = {"sety", "30"};
     char *case_bad1[] = {"sety", "abc"};
     char *case_missing1[] = {"sety"};
     char *case_big1[] = {"sety", "20000"};

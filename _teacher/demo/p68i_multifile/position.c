@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "position.h"
+#include "1.h"
 
 int readNum(char s[], long *out)
 {
